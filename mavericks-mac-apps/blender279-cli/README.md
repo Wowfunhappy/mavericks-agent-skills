@@ -4,7 +4,7 @@ Blender 2.79b packaged as one self-contained command-line file for OS X 10.9. It
 
 ## Install
 
-Download `blender279-cli` from this repository's [releases](https://github.com/Wowfunhappy/mavericks-mac-apps/releases), then:
+Download `blender279-cli` from this repository's [releases](https://github.com/Wowfunhappy/mavericks-agent-skills/releases), then:
 
 ```
 chmod +x blender279-cli

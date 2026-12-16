@@ -5,7 +5,7 @@ Language models are good at building small apps and utilities, but they usually 
 - Agents are not discouraged from using side drawers. Side drawers are fun and whimsical!
 - Software meant to be left running in the background should be built as a Preference Pane, not an app.
 
-If [blender279-cli](https://github.com/Wowfunhappy/mavericks-mac-apps/releases/tag/blender279-cli-2.79b) is installed, the agent will use Blender to create an app icon. Alternately, it can also use three.js if a modern WebKit is installed.
+If [blender279-cli](https://github.com/Wowfunhappy/mavericks-agent-skills/releases/tag/blender279-cli-2.79b) is installed, the agent will use Blender to create an app icon. Alternately, it can also use three.js if a modern WebKit is installed.
 
 The skill is intended to be used with the Xcode command line tools rather than the full Xcode app, for two reasons:
 - Agents have trouble using the GUI interface builder and/or hand-writing nib files. It's better to just have them build UIs programmatically.
@@ -17,13 +17,15 @@ The skill is intended to be used with the Xcode command line tools rather than t
 
 ## Install
 
-Clone it into your skills folder:
+Clone the repository and copy the skill into your skills folder:
 
 ```
-git clone https://github.com/Wowfunhappy/mavericks-mac-apps ~/.claude/skills/mavericks-mac-apps
+git clone https://github.com/Wowfunhappy/mavericks-agent-skills
+mkdir -p ~/.claude/skills
+cp -R mavericks-agent-skills/mavericks-mac-apps ~/.claude/skills/
 ```
 
-To use it in one project only, clone it into that project's `.claude/skills/` instead.
+To use it in one project only, copy it into that project's `.claude/skills/` instead.
 
 ## What it covers
 
@@ -47,7 +49,7 @@ To use it in one project only, clone it into that project's `.claude/skills/` in
 
 - A Mac running OS X 10.9.5 with the Xcode command line tools
 - For icons, one of the following. The build script uses the first one it finds.
-  - `blender279-cli`: Blender 2.79b packaged as one command-line file. Download it from the [releases](https://github.com/Wowfunhappy/mavericks-mac-apps/releases); see [`blender279-cli/`](blender279-cli/README.md) for installing and building it.
+  - `blender279-cli`: Blender 2.79b packaged as one command-line file. Download it from the [releases](https://github.com/Wowfunhappy/mavericks-agent-skills/releases); see [`blender279-cli/`](blender279-cli/README.md) for installing and building it.
   - A system WebKit with `WKWebView` and WebGL, which renders the bundled three.js scenes
   - Neither: the icon is drawn with 2D code
 
